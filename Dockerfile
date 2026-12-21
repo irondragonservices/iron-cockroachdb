@@ -25,7 +25,7 @@ RUN adduser -s /bin/true -u 1000 -D -h /cockroach app \
 # architecture other than amd64. The official image is the same artefact from
 # the same vendor, already fetched over an authenticated channel, and it has an
 # arm64 manifest.
-FROM cockroachdb/cockroach:v26.4.2@sha256:ad63ef3bd0c6ff6bd85755200c21a17b0efad83ac063981172dd7865fbbc3ea7 AS cdb
+FROM cockroachdb/cockroach:v26.4.3@sha256:e65ed42aecf4ff3090301a06c3bfcc1e7a079bc97878cefb844b7b811f40c764 AS cdb
 
 # Fail the whole pipeline on the first failure. Without this the `ldd | awk |
 # while read` below reports success even when ldd finds nothing, and the image
